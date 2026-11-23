@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="以物易物">
+  <rect width="32" height="32" rx="8" fill="#1F5E63"/>
+  <path fill="#E8C56B" d="M6.5 11.25h13.2l-3.05-3.05 1.45-1.45 5.55 5.55-5.55 5.55-1.45-1.45 3.05-3.05H6.5z"/>
+  <path fill="#F4E7C8" d="M25.5 20.75H12.3l3.05 3.05-1.45 1.45-5.55-5.55 5.55-5.55 1.45 1.45-3.05 3.05h13.2z"/>
+</svg>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>瑪奇M 韓版S1・艾明馬夏以物易物</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#E9EFEE; --surface:#FFFFFF; --surface-2:#F3F6F5; --ink:#1C2830; --muted:#5B6A72;
+  --line:#CBD6D5; --lake:#1F5E63; --lake-soft:#D7E8E7; --gold:#9A6E1C; --gold-soft:#F4E7C8;
+  --maple:#A63A28; --maple-soft:#F6DED8; --check:#2E7D4F;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10181B; --surface:#182328; --surface-2:#1E2B31; --ink:#E4ECEB; --muted:#9AABB1;
+    --line:#2C3C43; --lake:#6FBFC4; --lake-soft:#1B3A3D; --gold:#E0B35A; --gold-soft:#3A2F17;
+    --maple:#F08A73; --maple-soft:#3D2019; --check:#6CCB91;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10181B; --surface:#182328; --surface-2:#1E2B31; --ink:#E4ECEB; --muted:#9AABB1;
+  --line:#2C3C43; --lake:#6FBFC4; --lake-soft:#1B3A3D; --gold:#E0B35A; --gold-soft:#3A2F17;
+  --maple:#F08A73; --maple-soft:#3D2019; --check:#6CCB91;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+.serif{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+ko{font-size:.8em;color:var(--muted);font-weight:400}
+
+/* 頁首 */
+header.hero{padding:36px 0 20px}
+.season{display:inline-block;font-size:13px;color:var(--gold);background:var(--gold-soft);padding:2px 10px;border-radius:20px;font-weight:500}
+h1{font-family:"Noto Serif TC","Songti TC",serif;font-weight:900;font-size:clamp(30px,8vw,42px);line-height:1.2;margin:12px 0 8px;letter-spacing:.02em}
+.lede{color:var(--muted);margin:0 0 18px;font-size:15px}
+.swap-mark{display:flex;align-items:center;gap:10px;margin:18px 0 4px}
+.swap-mark span{flex:1;height:2px;background:var(--line)}
+.swap-mark b{font-family:"Noto Serif TC",serif;font-size:22px;color:var(--lake)}
+.notice{background:var(--surface);border-left:4px solid var(--gold);padding:12px 14px;border-radius:0 10px 10px 0;font-size:14px;color:var(--muted)}
+.notice strong{color:var(--ink)}
+
+/* 篩選列 */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line);margin-top:20px}
+.bar .wrap{display:flex;align-items:center;gap:8px;padding:10px 16px;overflow-x:auto;scrollbar-width:none}
+.bar .wrap::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font:inherit;font-size:14px;padding:6px 12px;border-radius:20px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--lake);border-color:var(--lake);color:var(--surface)}
+
+/* 推薦區 */
+section{margin:28px 0}
+h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:22px;font-weight:900;margin:0 0 4px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pick{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:inherit;display:block}
+.pick .nm{font-weight:700}
+.pick .how{font-size:13px;color:var(--muted)}
+.pick.must{border-color:var(--maple);background:linear-gradient(var(--maple-soft),var(--maple-soft)) top/100% 4px no-repeat,var(--surface)}
+
+/* NPC 區塊 */
+.npc{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin:14px 0;overflow:hidden}
+.npc-head{display:flex;align-items:center;gap:12px;padding:14px 14px 10px}
+.npc-name{font-weight:700;font-size:18px;line-height:1.3}
+.npc-loc{font-size:13px;color:var(--muted)}
+.trade{border-top:1px dashed var(--line);padding:12px 14px;display:grid;grid-template-columns:1fr;gap:6px 10px}
+.swap{display:grid;grid-template-columns:1fr 28px 1fr;align-items:center;gap:6px}
+.item{background:var(--surface-2);border-radius:10px;padding:8px 10px;display:flex;align-items:center;gap:8px;min-width:0}
+.item .t{font-size:14px;line-height:1.35;min-width:0;overflow-wrap:anywhere}
+.item .q{font-weight:700;color:var(--lake)}
+.item.get{background:var(--lake-soft)}
+.arrow{text-align:center;color:var(--lake);font-size:18px;font-weight:700}
+.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+.tag.must{background:var(--maple-soft);color:var(--maple);border-color:transparent;font-weight:700}
+.tag.rec{background:var(--gold-soft);color:var(--gold);border-color:transparent;font-weight:700}
+.tag.warn{border-style:dashed}
+.note{grid-column:1/-1;font-size:13px;color:var(--muted);margin:0}
+.chip:focus-visible,.pick:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.item .k{display:block;font-size:12px;color:var(--muted)}
+.hidden{display:none!important}
+.empty{text-align:center;color:var(--muted);padding:24px 0}
+
+/* 小提醒 */
+.tips{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 16px}
+.tips p{margin:12px 0;font-size:15px}
+.tips p+p{border-top:1px solid var(--line);padding-top:12px}
+footer{color:var(--muted);font-size:13px;padding:8px 0 40px}
+footer a{color:var(--lake)}
+@media (max-width:380px){
+  .swap{grid-template-columns:1fr;gap:4px}
+  .arrow{transform:rotate(90deg);height:18px}
+  .picks{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <span class="season">韓服 S1 聖騎士賽季・2025/9/25 更新</span>
+    <h1>艾明馬夏<br>以物易物速查</h1>
+    <p class="lede">瑪奇M 韓服 S1 開放的新城鎮「艾明馬夏（이멘마하）」，NPC 交換一頁看完。</p>
+    <div class="swap-mark" aria-hidden="true"><span></span><b>付出 ⇄ 獲得</b><span></span></div>
+    <div class="notice"><strong>資料說明：</strong>整理自韓服 S1 開服時的社群統計（Inven、나무위키、Arca）。部分次數與重置週期在後續改版有調整，台服也可能不同，請以遊戲內顯示為準。標「週期待確認」的項目，來源只寫了次數。</div>
+  </header>
+</div>
+
+<nav class="bar" aria-label="篩選">
+  <div class="wrap" role="group">
+    <button class="chip" data-f="all" aria-pressed="true">全部</button>
+    <button class="chip" data-f="must" aria-pressed="false">必換</button>
+    <button class="chip" data-f="rec" aria-pressed="false">推薦</button>
+    <button class="chip" data-f="daily" aria-pressed="false">每日</button>
+    <button class="chip" data-f="weekly" aria-pressed="false">每週</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section aria-labelledby="h-picks">
+    <h2 id="h-picks">高效率推薦</h2>
+    <p class="sub">S1 後玩家最常提到的四條路線，點一下跳到該交換。</p>
+    <div class="picks" id="picks"></div>
+  </section>
+
+  <section aria-labelledby="h-emain">
+    <h2 id="h-emain">艾明馬夏 NPC</h2>
+    <p class="sub">依 NPC 分組。位置欄只寫有來源確認的部分，其餘請用遊戲內 NPC 搜尋。</p>
+    <div id="emain"></div>
+  </section>
+
+  <section aria-labelledby="h-other">
+    <h2 id="h-other">其他地區・S1 相關</h2>
+    <p class="sub">不在艾明馬夏，但 S1 後被列為每週必做。</p>
+    <div id="other"></div>
+  </section>
+
+  <p class="empty hidden" id="empty">這個篩選條件下沒有交換。換個篩選看看。</p>
+
+  <section aria-labelledby="h-tips">
+    <h2 id="h-tips">使用小提醒</h2>
+    <div class="tips">
+      <p><strong>分身越多越划算。</strong>大部分交換以角色計算，標「帳號」或「伺服器」的才是全帳號共用一次。</p>
+      <p><strong>重置時間。</strong>韓服每日 06:00 重置（台灣時間 05:00）。</p>
+      <p><strong>料理等級門檻。</strong>南瓜湯、咖哩飯、綠茶可麗餅蛋糕、辣魚湯等都要一定料理等級，新手可先做繩索、麵粉這類不吃料理的交換。</p>
+      <p><strong>花束換聖水不一定划算。</strong>韓服玩家指出南瓜派換聖水箱差不多是打平，花束也能在花店直接買，有餘力再做。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>資料整理日期：2026/11/23（內容以韓服 S1 開服時 2025/9–10 為主；韓服目前已進入 S2，部分交換可能已變動）。<br>
+  主要來源：<a href="https://www.inven.co.kr/board/mabimo/6366/583">Inven〈이멘 마하 NPC 물물 교환 리스트〉</a>、나무위키〈마비노기 모바일/특별 상점〉、Arca 마비노기 모바일 채널。</p>
+  <p>非官方粉絲整理，與 Nexon 無關。</p>
+</footer>
+
+<script>
+const TRADES = [
+  {id:"galvin-rope", npc:"galvin", give:["⚙️","分解裝備零件","×1000","분해된 장비 부품"], get:["🪢","堅固繩索","×1","튼튼한 밧줄"],
+   limit:"每週 1 次", period:"weekly", scope:"帳號", tier:"must",
+   note:"繩索原本要經「長莖 → 植物纖維 → 繩子 → 堅固繩索」四段加工，這筆直接跳過。後續改版改為伺服器每週 1 次。", pick:"堅固繩索"},
+  {id:"gordon-flour", npc:"gordon", give:["🍚","米","×30","쌀"], get:["🌾","麵粉","×10","밀가루"],
+   limit:"每週 5 次", period:"weekly", scope:"角色", tier:"", note:"生活材料補充，做蛋糕、派的人用得到。"},
+  {id:"gordon-potato", npc:"gordon", give:["🍵","發酵茶葉","×10","발효된 찻잎"], get:["🥔","沉重馬鈴薯","×5","묵직한 감자"],
+   limit:"每週 1 次", period:"weekly", scope:"帳號", tier:"", note:"發酵茶葉要「採茶樹 → 乾燥茶葉 → 發酵茶葉」多段加工，門檻較高。"},
+  {id:"del-bouquet", npc:"del", give:["🧱","黏土","×100","점토"], get:["💐","贈禮用花束","×1","선물용 꽃다발"],
+   limit:"每日 1 次", period:"daily", scope:"角色", tier:"", note:"花束可拿去找朵娜換聖水 ×1。"},
+  {id:"del-herbs", npc:"del", give:["💠","藍色繡球花","×10","파란 수국"], get:["🌿","藥草花（4 選 1）","×10","화살꽃 등"],
+   limit:"每種 3 次", period:"unknown", scope:"角色", tier:"",
+   note:"可換箭花（화살꽃）、躲躲花（숨숨꽃）、傷痕花（생채기꽃）、鎮靜草（진정초），每種各自計 3 次。藍色繡球花的台服譯名尚未確認。"},
+  {id:"delen-leather", npc:"delen", give:["🍲","南瓜湯","×2","호박 수프"], get:["🟫","最高級皮革+","×1","최상급 가죽+"],
+   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"rec", note:"高階材料，S1 後的推薦清單常客。", pick:"最高級材料"},
+  {id:"delen-wood", npc:"delen", give:["🍲","南瓜湯","×2","호박 수프"], get:["🪵","最高級木材+","×1","최상급 목재+"],
+   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"rec", note:"與皮革分開計次，兩筆都能換。"},
+  {id:"donna-box", npc:"donna", give:["🥧","南瓜派","×3","호박 파이"], get:["💧","聖水捆綁箱（聖水 ×10）","×1","성수 묶음 상자"],
+   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:"聖水補充路線，但材料成本接近打平。"},
+  {id:"donna-water", npc:"donna", give:["💐","贈禮用花束","×1","선물용 꽃다발"], get:["💧","聖水","×1","성수"],
+   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:"搭配德爾的黏土換花束一起做。"},
+  {id:"eleanor-cloth", npc:"eleanor", give:["🍰","綠茶可麗餅蛋糕","×2","녹차 크레이프 케이크"], get:["🧵","最高級布料+","×1","최상급 옷감+"],
+   limit:"2 次", period:"unknown", scope:"角色", tier:"rec", note:"布料高階補充。蛋糕吃鮮奶油與砂糖，材料要先算好。"},
+  {id:"osla-iron", npc:"osla", give:["🍛","咖哩飯","×1","카레라이스"], get:["🔩","鐵錠","×5","철괴"],
+   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"", note:"跟隕鐵錠分開計次。"},
+  {id:"osla-meteor", npc:"osla", give:["🍛","咖哩飯","×2","카레라이스"], get:["☄️","隕鐵錠","×1","운철괴"],
+   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"rec",
+   note:"S1 新材料。開服初期隕鐵錠價格高時最划算，之後效益會隨市價下降。", pick:"隕鐵錠"},
+  {id:"craig-bandage", npc:"craig", give:["🐟","金銀辣魚湯","×1","금은 매운탕"], get:["🩹","最高級繃帶（5 選 1）","×3","최상급 붕대"],
+   limit:"每種 1 次", period:"unknown", scope:"帳號", tier:"",
+   note:"可選耐熱、防抗、絕緣、祝福、封印繃帶，各自計次。"},
+  {id:"elaine-log-a", npc:"elaine", give:["🪵","最高級原木+","×100","최상급 통나무+"], get:["🪵","堅硬原木","×3","단단한 통나무"],
+   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:"列表中這筆出現兩次，可能共可換 2 次。"},
+  {id:"elaine-leather", npc:"elaine", give:["☄️","隕鐵礦石","×100","운철 광석"], get:["🟫","皮革+","×3","가죽+"],
+   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:""},
+  {id:"aideren-silver", npc:"aideren", give:["🐟","鱸魚辣魚湯","×1","농어 매운탕"], get:["🥈","銀合金錠","×10","은합금괴"],
+   limit:"每週 1 次", period:"weekly", scope:"角色", tier:"must",
+   note:"效率極高，韓服幾乎人人必做。S1 後隕鐵相關工序增加，金屬鏈材料更吃緊。", pick:"銀合金錠"}
+];
+
+const NPCS = {
+  galvin:{zh:"加爾文", ko:"갈빈", loc:"艾明馬夏・旅館", area:"emain"},
+  gordon:{zh:"戈登", ko:"고든", loc:"艾明馬夏", area:"emain"},
+  del:{zh:"德爾", ko:"델", loc:"艾明馬夏", area:"emain"},
+  delen:{zh:"德倫", ko:"델렌", loc:"艾明馬夏・雜貨店", area:"emain"},
+  donna:{zh:"朵娜", ko:"도나", loc:"艾明馬夏・教堂", area:"emain"},
+  eleanor:{zh:"艾蓮諾", ko:"엘레노아", loc:"艾明馬夏", area:"emain"},
+  osla:{zh:"奧斯拉", ko:"오슬라", loc:"艾明馬夏", area:"emain"},
+  craig:{zh:"克雷格", ko:"크레이그", loc:"艾明馬夏・官署（魔物討伐證明商店）", area:"emain"},
+  elaine:{zh:"伊蓮", ko:"일레인", loc:"森麥平原（센마이 평원，城外）", area:"emain"},
+  aideren:{zh:"艾德倫", ko:"아이데른", loc:"班克爾（반호르）", area:"other"}
+};
+
+const PERIOD = {daily:"每日", weekly:"每週", unknown:"週期待確認"};
+let filter = "all";
+
+function itemHTML(it, cls){
+  return `<div class="item ${cls}"><span class="t">${it[1]} <span class="q">${it[2]}</span>${it[3] ? `<span class="k">${it[3]}</span>` : ""}</span></div>`;
+}
+function tradeHTML(t){
+  const tier = t.tier === "must" ? '<span class="tag must">必換</span>' : t.tier === "rec" ? '<span class="tag rec">推薦</span>' : "";
+  const per = `<span class="tag${t.period==="unknown"?" warn":""}">${PERIOD[t.period]}</span>`;
+  return `<div class="trade" id="t-${t.id}" data-id="${t.id}">
+    <div class="swap">${itemHTML(t.give,"give")}<div class="arrow" aria-label="換成">→</div>${itemHTML(t.get,"get")}</div>
+    <div class="meta">${tier}${per}<span class="tag">${t.limit}</span><span class="tag">每${t.scope}</span></div>
+    ${t.note ? `<p class="note">${t.note}</p>` : ""}
+  </div>`;
+}
+function render(){
+  for (const area of ["emain","other"]){
+    const box = document.getElementById(area);
+    box.innerHTML = Object.entries(NPCS).filter(([,n]) => n.area === area).map(([key,n]) => {
+      const rows = TRADES.filter(t => t.npc === key).map(tradeHTML).join("");
+      return `<article class="npc" data-npc="${key}">
+        <div class="npc-head">
+        <div><div class="npc-name">${n.zh} <ko>${n.ko}</ko></div><div class="npc-loc">${n.loc}</div></div></div>
+        ${rows}</article>`;
+    }).join("");
+  }
+  const picks = TRADES.filter(t => t.pick);
+  document.getElementById("picks").innerHTML = picks.map(t => {
+    const n = NPCS[t.npc];
+    return `<a class="pick ${t.tier}" href="#t-${t.id}"><div class="nm">${t.pick}</div><div class="how">${n.zh}・${t.give[1]} ${t.give[2]}<br>${t.limit}</div></a>`;
+  }).join("");
+}
+function match(t){
+  if (filter === "all") return true;
+  if (filter === "must" || filter === "rec") return t.tier === filter;
+  if (filter === "daily" || filter === "weekly") return t.period === filter;
+  return true;
+}
+function apply(){
+  let shown = 0;
+  TRADES.forEach(t => {
+    const ok = match(t);
+    document.getElementById("t-" + t.id).classList.toggle("hidden", !ok);
+    if (ok) shown++;
+  });
+  document.querySelectorAll(".npc").forEach(card => {
+    card.classList.toggle("hidden", !card.querySelector(".trade:not(.hidden)"));
+  });
+  ["emain","other"].forEach(a => {
+    const sec = document.getElementById(a).closest("section");
+    sec.classList.toggle("hidden", !sec.querySelector(".npc:not(.hidden)"));
+  });
+  document.getElementById("empty").classList.toggle("hidden", shown > 0);
+}
+document.querySelectorAll(".chip[data-f]").forEach(c => c.addEventListener("click", () => {
+  filter = c.dataset.f;
+  document.querySelectorAll(".chip[data-f]").forEach(x => x.setAttribute("aria-pressed", x === c ? "true" : "false"));
+  apply();
+}));
+render(); apply();
+</script>
+</body>
+</html>
