@@ -343,7 +343,7 @@
    "times": 2,
    "period": "weekly",
    "scope": "character",
-   "tier": "rec",
+   "tier": "must",
    "server": "TW+KR",
    "sources": [
     "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
@@ -366,7 +366,7 @@
    "times": 2,
    "period": "weekly",
    "scope": "character",
-   "tier": "rec",
+   "tier": "must",
    "server": "TW+KR",
    "sources": [
     "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
