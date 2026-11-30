@@ -1,288 +1,170 @@
-<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>瑪奇M 韓版S1・艾明馬夏以物易物</title>
-<link rel="icon" href="/favicon.ico" sizes="32x32">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#E9EFEE; --surface:#FFFFFF; --surface-2:#F3F6F5; --ink:#1C2830; --muted:#5B6A72;
-  --line:#CBD6D5; --lake:#1F5E63; --lake-soft:#D7E8E7; --gold:#9A6E1C; --gold-soft:#F4E7C8;
-  --maple:#A63A28; --maple-soft:#F6DED8; --check:#2E7D4F;
-  color-scheme:light;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#10181B; --surface:#182328; --surface-2:#1E2B31; --ink:#E4ECEB; --muted:#9AABB1;
-    --line:#2C3C43; --lake:#6FBFC4; --lake-soft:#1B3A3D; --gold:#E0B35A; --gold-soft:#3A2F17;
-    --maple:#F08A73; --maple-soft:#3D2019; --check:#6CCB91;
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#10181B; --surface:#182328; --surface-2:#1E2B31; --ink:#E4ECEB; --muted:#9AABB1;
-  --line:#2C3C43; --lake:#6FBFC4; --lake-soft:#1B3A3D; --gold:#E0B35A; --gold-soft:#3A2F17;
-  --maple:#F08A73; --maple-soft:#3D2019; --check:#6CCB91;
-  color-scheme:dark;
-}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
-  font-size:16px;line-height:1.6;-webkit-text-size-adjust:100%}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
-.wrap{max-width:640px;margin:0 auto;padding:0 16px}
-.serif{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
-ko{font-size:.8em;color:var(--muted);font-weight:400}
-
-/* 頁首 */
-header.hero{padding:36px 0 20px}
-.season{display:inline-block;font-size:13px;color:var(--gold);background:var(--gold-soft);padding:2px 10px;border-radius:20px;font-weight:500}
-h1{font-family:"Noto Serif TC","Songti TC",serif;font-weight:900;font-size:clamp(30px,8vw,42px);line-height:1.2;margin:12px 0 8px;letter-spacing:.02em}
-.lede{color:var(--muted);margin:0 0 18px;font-size:15px}
-.swap-mark{display:flex;align-items:center;gap:10px;margin:18px 0 4px}
-.swap-mark span{flex:1;height:2px;background:var(--line)}
-.swap-mark b{font-family:"Noto Serif TC",serif;font-size:22px;color:var(--lake)}
-.notice{background:var(--surface);border-left:4px solid var(--gold);padding:12px 14px;border-radius:0 10px 10px 0;font-size:14px;color:var(--muted)}
-.notice strong{color:var(--ink)}
-
-/* 篩選列 */
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line);margin-top:20px}
-.bar .wrap{display:flex;align-items:center;gap:8px;padding:10px 16px;overflow-x:auto;scrollbar-width:none}
-.bar .wrap::-webkit-scrollbar{display:none}
-.chip{flex:none;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font:inherit;font-size:14px;padding:6px 12px;border-radius:20px;cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--lake);border-color:var(--lake);color:var(--surface)}
-
-/* 推薦區 */
-section{margin:28px 0}
-h2{font-family:"Noto Serif TC","Songti TC",serif;font-size:22px;font-weight:900;margin:0 0 4px}
-.sub{color:var(--muted);font-size:14px;margin:0 0 14px}
-.picks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pick{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:inherit;display:block}
-.pick .nm{font-weight:700}
-.pick .how{font-size:13px;color:var(--muted)}
-.pick.must{border-color:var(--maple);background:linear-gradient(var(--maple-soft),var(--maple-soft)) top/100% 4px no-repeat,var(--surface)}
-
-/* NPC 區塊 */
-.npc{background:var(--surface);border:1px solid var(--line);border-radius:16px;margin:14px 0;overflow:hidden}
-.npc-head{display:flex;align-items:center;gap:12px;padding:14px 14px 10px}
-.npc-name{font-weight:700;font-size:18px;line-height:1.3}
-.npc-loc{font-size:13px;color:var(--muted)}
-.trade{border-top:1px dashed var(--line);padding:12px 14px;display:grid;grid-template-columns:1fr;gap:6px 10px}
-.swap{display:grid;grid-template-columns:1fr 28px 1fr;align-items:center;gap:6px}
-.item{background:var(--surface-2);border-radius:10px;padding:8px 10px;display:flex;align-items:center;gap:8px;min-width:0}
-.item .t{font-size:14px;line-height:1.35;min-width:0;overflow-wrap:anywhere}
-.item .q{font-weight:700;color:var(--lake)}
-.item.get{background:var(--lake-soft)}
-.arrow{text-align:center;color:var(--lake);font-size:18px;font-weight:700}
-.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.tag{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
-.tag.must{background:var(--maple-soft);color:var(--maple);border-color:transparent;font-weight:700}
-.tag.rec{background:var(--gold-soft);color:var(--gold);border-color:transparent;font-weight:700}
-.tag.warn{border-style:dashed}
-.note{grid-column:1/-1;font-size:13px;color:var(--muted);margin:0}
-.chip:focus-visible,.pick:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.item .k{display:block;font-size:12px;color:var(--muted)}
-.hidden{display:none!important}
-.empty{text-align:center;color:var(--muted);padding:24px 0}
-
-/* 小提醒 */
-.tips{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:6px 16px}
-.tips p{margin:12px 0;font-size:15px}
-.tips p+p{border-top:1px solid var(--line);padding-top:12px}
-footer{color:var(--muted);font-size:13px;padding:8px 0 40px}
-footer a{color:var(--lake)}
-@media (max-width:380px){
-  .swap{grid-template-columns:1fr;gap:4px}
-  .arrow{transform:rotate(90deg);height:18px}
-  .picks{grid-template-columns:1fr}
-}
-</style>
-</head>
-<body>
-
-<div class="wrap">
-  <header class="hero">
-    <span class="season">韓服 S1 聖騎士賽季・2025/9/25 更新</span>
-    <h1>艾明馬夏<br>以物易物速查</h1>
-    <p class="lede">瑪奇M 韓服 S1 開放的新城鎮「艾明馬夏（이멘마하）」，NPC 交換一頁看完。</p>
-    <div class="swap-mark" aria-hidden="true"><span></span><b>付出 ⇄ 獲得</b><span></span></div>
-    <div class="notice"><strong>資料說明：</strong>整理自韓服 S1 開服時的社群統計（Inven、나무위키、Arca）。部分次數與重置週期在後續改版有調整，台服也可能不同，請以遊戲內顯示為準。標「週期待確認」的項目，來源只寫了次數。</div>
-  </header>
-</div>
-
-<nav class="bar" aria-label="篩選">
-  <div class="wrap" role="group">
-    <button class="chip" data-f="all" aria-pressed="true">全部</button>
-    <button class="chip" data-f="must" aria-pressed="false">必換</button>
-    <button class="chip" data-f="rec" aria-pressed="false">推薦</button>
-    <button class="chip" data-f="daily" aria-pressed="false">每日</button>
-    <button class="chip" data-f="weekly" aria-pressed="false">每週</button>
-  </div>
-</nav>
-
-<main class="wrap">
-  <section aria-labelledby="h-picks">
-    <h2 id="h-picks">高效率推薦</h2>
-    <p class="sub">S1 後玩家最常提到的四條路線，點一下跳到該交換。</p>
-    <div class="picks" id="picks"></div>
-  </section>
-
-  <section aria-labelledby="h-emain">
-    <h2 id="h-emain">艾明馬夏 NPC</h2>
-    <p class="sub">依 NPC 分組。位置欄只寫有來源確認的部分，其餘請用遊戲內 NPC 搜尋。</p>
-    <div id="emain"></div>
-  </section>
-
-  <section aria-labelledby="h-other">
-    <h2 id="h-other">其他地區・S1 相關</h2>
-    <p class="sub">不在艾明馬夏，但 S1 後被列為每週必做。</p>
-    <div id="other"></div>
-  </section>
-
-  <p class="empty hidden" id="empty">這個篩選條件下沒有交換。換個篩選看看。</p>
-
-  <section aria-labelledby="h-tips">
-    <h2 id="h-tips">使用小提醒</h2>
-    <div class="tips">
-      <p><strong>分身越多越划算。</strong>大部分交換以角色計算，標「帳號」或「伺服器」的才是全帳號共用一次。</p>
-      <p><strong>重置時間。</strong>韓服每日 06:00 重置（台灣時間 05:00）。</p>
-      <p><strong>料理等級門檻。</strong>南瓜湯、咖哩飯、綠茶可麗餅蛋糕、辣魚湯等都要一定料理等級，新手可先做繩索、麵粉這類不吃料理的交換。</p>
-      <p><strong>花束換聖水不一定划算。</strong>韓服玩家指出南瓜派換聖水箱差不多是打平，花束也能在花店直接買，有餘力再做。</p>
-    </div>
-  </section>
-</main>
-
-<footer class="wrap">
-  <p>資料整理日期：2026/11/23（內容以韓服 S1 開服時 2025/9–10 為主；韓服目前已進入 S2，部分交換可能已變動）。<br>
-  主要來源：<a href="https://www.inven.co.kr/board/mabimo/6366/583">Inven〈이멘 마하 NPC 물물 교환 리스트〉</a>、나무위키〈마비노기 모바일/특별 상점〉、Arca 마비노기 모바일 채널。</p>
-  <p>非官方粉絲整理，與 Nexon 無關。</p>
-</footer>
-
-<script>
-const TRADES = [
-  {id:"galvin-rope", npc:"galvin", give:["⚙️","分解裝備零件","×1000","분해된 장비 부품"], get:["🪢","堅固繩索","×1","튼튼한 밧줄"],
-   limit:"每週 1 次", period:"weekly", scope:"帳號", tier:"must",
-   note:"繩索原本要經「長莖 → 植物纖維 → 繩子 → 堅固繩索」四段加工，這筆直接跳過。後續改版改為伺服器每週 1 次。", pick:"堅固繩索"},
-  {id:"gordon-flour", npc:"gordon", give:["🍚","米","×30","쌀"], get:["🌾","麵粉","×10","밀가루"],
-   limit:"每週 5 次", period:"weekly", scope:"角色", tier:"", note:"生活材料補充，做蛋糕、派的人用得到。"},
-  {id:"gordon-potato", npc:"gordon", give:["🍵","發酵茶葉","×10","발효된 찻잎"], get:["🥔","沉重馬鈴薯","×5","묵직한 감자"],
-   limit:"每週 1 次", period:"weekly", scope:"帳號", tier:"", note:"發酵茶葉要「採茶樹 → 乾燥茶葉 → 發酵茶葉」多段加工，門檻較高。"},
-  {id:"del-bouquet", npc:"del", give:["🧱","黏土","×100","점토"], get:["💐","贈禮用花束","×1","선물용 꽃다발"],
-   limit:"每日 1 次", period:"daily", scope:"角色", tier:"", note:"花束可拿去找朵娜換聖水 ×1。"},
-  {id:"del-herbs", npc:"del", give:["💠","藍色繡球花","×10","파란 수국"], get:["🌿","藥草花（4 選 1）","×10","화살꽃 등"],
-   limit:"每種 3 次", period:"unknown", scope:"角色", tier:"",
-   note:"可換箭花（화살꽃）、躲躲花（숨숨꽃）、傷痕花（생채기꽃）、鎮靜草（진정초），每種各自計 3 次。藍色繡球花的台服譯名尚未確認。"},
-  {id:"delen-leather", npc:"delen", give:["🍲","南瓜湯","×2","호박 수프"], get:["🟫","最高級皮革+","×1","최상급 가죽+"],
-   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"rec", note:"高階材料，S1 後的推薦清單常客。", pick:"最高級材料"},
-  {id:"delen-wood", npc:"delen", give:["🍲","南瓜湯","×2","호박 수프"], get:["🪵","最高級木材+","×1","최상급 목재+"],
-   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"rec", note:"與皮革分開計次，兩筆都能換。"},
-  {id:"donna-box", npc:"donna", give:["🥧","南瓜派","×3","호박 파이"], get:["💧","聖水捆綁箱（聖水 ×10）","×1","성수 묶음 상자"],
-   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:"聖水補充路線，但材料成本接近打平。"},
-  {id:"donna-water", npc:"donna", give:["💐","贈禮用花束","×1","선물용 꽃다발"], get:["💧","聖水","×1","성수"],
-   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:"搭配德爾的黏土換花束一起做。"},
-  {id:"eleanor-cloth", npc:"eleanor", give:["🍰","綠茶可麗餅蛋糕","×2","녹차 크레이프 케이크"], get:["🧵","最高級布料+","×1","최상급 옷감+"],
-   limit:"2 次", period:"unknown", scope:"角色", tier:"rec", note:"布料高階補充。蛋糕吃鮮奶油與砂糖，材料要先算好。"},
-  {id:"osla-iron", npc:"osla", give:["🍛","咖哩飯","×1","카레라이스"], get:["🔩","鐵錠","×5","철괴"],
-   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"", note:"跟隕鐵錠分開計次。"},
-  {id:"osla-meteor", npc:"osla", give:["🍛","咖哩飯","×2","카레라이스"], get:["☄️","隕鐵錠","×1","운철괴"],
-   limit:"每週 2 次", period:"weekly", scope:"角色", tier:"rec",
-   note:"S1 新材料。開服初期隕鐵錠價格高時最划算，之後效益會隨市價下降。", pick:"隕鐵錠"},
-  {id:"craig-bandage", npc:"craig", give:["🐟","金銀辣魚湯","×1","금은 매운탕"], get:["🩹","最高級繃帶（5 選 1）","×3","최상급 붕대"],
-   limit:"每種 1 次", period:"unknown", scope:"帳號", tier:"",
-   note:"可選耐熱、防抗、絕緣、祝福、封印繃帶，各自計次。"},
-  {id:"elaine-log-a", npc:"elaine", give:["🪵","最高級原木+","×100","최상급 통나무+"], get:["🪵","堅硬原木","×3","단단한 통나무"],
-   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:"列表中這筆出現兩次，可能共可換 2 次。"},
-  {id:"elaine-leather", npc:"elaine", give:["☄️","隕鐵礦石","×100","운철 광석"], get:["🟫","皮革+","×3","가죽+"],
-   limit:"1 次", period:"unknown", scope:"角色", tier:"", note:""},
-  {id:"aideren-silver", npc:"aideren", give:["🐟","鱸魚辣魚湯","×1","농어 매운탕"], get:["🥈","銀合金錠","×10","은합금괴"],
-   limit:"每週 1 次", period:"weekly", scope:"角色", tier:"must",
-   note:"效率極高，韓服幾乎人人必做。S1 後隕鐵相關工序增加，金屬鏈材料更吃緊。", pick:"銀合金錠"}
-];
-
-const NPCS = {
-  galvin:{zh:"加爾文", ko:"갈빈", loc:"艾明馬夏・旅館", area:"emain"},
-  gordon:{zh:"戈登", ko:"고든", loc:"艾明馬夏", area:"emain"},
-  del:{zh:"德爾", ko:"델", loc:"艾明馬夏", area:"emain"},
-  delen:{zh:"德倫", ko:"델렌", loc:"艾明馬夏・雜貨店", area:"emain"},
-  donna:{zh:"朵娜", ko:"도나", loc:"艾明馬夏・教堂", area:"emain"},
-  eleanor:{zh:"艾蓮諾", ko:"엘레노아", loc:"艾明馬夏", area:"emain"},
-  osla:{zh:"奧斯拉", ko:"오슬라", loc:"艾明馬夏", area:"emain"},
-  craig:{zh:"克雷格", ko:"크레이그", loc:"艾明馬夏・官署（魔物討伐證明商店）", area:"emain"},
-  elaine:{zh:"伊蓮", ko:"일레인", loc:"森麥平原（센마이 평원，城外）", area:"emain"},
-  aideren:{zh:"艾德倫", ko:"아이데른", loc:"班克爾（반호르）", area:"other"}
-};
-
-const PERIOD = {daily:"每日", weekly:"每週", unknown:"週期待確認"};
-let filter = "all";
-
-function itemHTML(it, cls){
-  return `<div class="item ${cls}"><span class="t">${it[1]} <span class="q">${it[2]}</span>${it[3] ? `<span class="k">${it[3]}</span>` : ""}</span></div>`;
-}
-function tradeHTML(t){
-  const tier = t.tier === "must" ? '<span class="tag must">必換</span>' : t.tier === "rec" ? '<span class="tag rec">推薦</span>' : "";
-  const per = `<span class="tag${t.period==="unknown"?" warn":""}">${PERIOD[t.period]}</span>`;
-  return `<div class="trade" id="t-${t.id}" data-id="${t.id}">
-    <div class="swap">${itemHTML(t.give,"give")}<div class="arrow" aria-label="換成">→</div>${itemHTML(t.get,"get")}</div>
-    <div class="meta">${tier}${per}<span class="tag">${t.limit}</span><span class="tag">每${t.scope}</span></div>
-    ${t.note ? `<p class="note">${t.note}</p>` : ""}
-  </div>`;
-}
-function render(){
-  for (const area of ["emain","other"]){
-    const box = document.getElementById(area);
-    box.innerHTML = Object.entries(NPCS).filter(([,n]) => n.area === area).map(([key,n]) => {
-      const rows = TRADES.filter(t => t.npc === key).map(tradeHTML).join("");
-      return `<article class="npc" data-npc="${key}">
-        <div class="npc-head">
-        <div><div class="npc-name">${n.zh} <ko>${n.ko}</ko></div><div class="npc-loc">${n.loc}</div></div></div>
-        ${rows}</article>`;
-    }).join("");
-  }
-  const picks = TRADES.filter(t => t.pick);
-  document.getElementById("picks").innerHTML = picks.map(t => {
-    const n = NPCS[t.npc];
-    return `<a class="pick ${t.tier}" href="#t-${t.id}"><div class="nm">${t.pick}</div><div class="how">${n.zh}・${t.give[1]} ${t.give[2]}<br>${t.limit}</div></a>`;
-  }).join("");
-}
-function match(t){
-  if (filter === "all") return true;
-  if (filter === "must" || filter === "rec") return t.tier === filter;
-  if (filter === "daily" || filter === "weekly") return t.period === filter;
-  return true;
-}
-function apply(){
-  let shown = 0;
-  TRADES.forEach(t => {
-    const ok = match(t);
-    document.getElementById("t-" + t.id).classList.toggle("hidden", !ok);
-    if (ok) shown++;
-  });
-  document.querySelectorAll(".npc").forEach(card => {
-    card.classList.toggle("hidden", !card.querySelector(".trade:not(.hidden)"));
-  });
-  ["emain","other"].forEach(a => {
-    const sec = document.getElementById(a).closest("section");
-    sec.classList.toggle("hidden", !sec.querySelector(".npc:not(.hidden)"));
-  });
-  document.getElementById("empty").classList.toggle("hidden", shown > 0);
-}
-document.querySelectorAll(".chip[data-f]").forEach(c => c.addEventListener("click", () => {
-  filter = c.dataset.f;
-  document.querySelectorAll(".chip[data-f]").forEach(x => x.setAttribute("aria-pressed", x === c ? "true" : "false"));
-  apply();
-}));
-render(); apply();
-</script>
-</body>
-</html>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>瑪奇M 艾明馬夏以物易物速查・台服 S1</title><meta name="description" content="瑪奇 Mobile 台服 S1 艾明馬夏、山米爾平原、班克爾 NPC 以物易物一頁速查：付出、獲得、次數、重置週期。">
+<meta name="theme-color" content="#FFE600"><meta property="og:title" content="瑪奇M 艾明馬夏以物易物速查・台服 S1"><meta property="og:description" content="付出 ⇄ 獲得，一頁看完。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32"><link rel="alternate icon" href="favicon.ico"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:#FFFEF0;color:#0a0a0a;font-family:"Noto Sans TC","Noto Sans CJK TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.45}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:16px 16px calc(24px + env(safe-area-inset-bottom))}
+.hero,.npc,.stats div,.pick,.legend{background:#fff;border:3px solid #0a0a0a;box-shadow:6px 6px 0 #0a0a0a}
+.hero{display:flex;gap:14px;align-items:center;padding:16px;background:#FFE600}.fav{width:56px;height:56px;flex:none}.hero h1{margin:4px 0;font-size:34px;font-weight:900;line-height:1.15}.kicker{margin:0;font-weight:800;font-size:12px;background:#0a0a0a;color:#FFE600;display:inline-block;padding:2px 8px}.sub{margin:6px 0 0;font-size:13px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.stats div{padding:10px 6px;text-align:center}.stats b{display:block;font-size:24px;font-weight:900}.stats span{font-size:12px;font-weight:700}.stats div:nth-child(1){background:#5eead4}.stats div:nth-child(2){background:#FF3EA5;color:#fff}.stats div:nth-child(3){background:#a5b4fc}
+.legend{padding:10px 14px;font-size:13px;margin-bottom:6px}.legend p{margin:6px 0}.legend .tag{margin-right:4px}
+.ph,.area h2{display:inline-block;margin:24px 0 12px;background:#0a0a0a;color:#FFE600;padding:4px 12px;font-size:22px;font-weight:900}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}.pick{display:block;padding:12px;text-decoration:none;background:#FFE600}.pick:nth-child(3n+2){background:#5eead4}.pick:nth-child(3n){background:#FF3EA5;color:#fff}.pick b{display:block;font-size:16px;font-weight:900;margin-bottom:4px}.pick span{font-size:12px;font-weight:600}.pick:active{transform:translate(3px,3px);box-shadow:3px 3px 0 #0a0a0a}
+.bar{position:sticky;top:0;z-index:5;background:#FFFEF0;padding:12px 0 6px;margin-top:14px;border-bottom:3px solid #0a0a0a}
+#q{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:3px solid #0a0a0a;background:#fff;border-radius:0;box-shadow:3px 3px 0 #0a0a0a;outline:none}#q:focus{background:#fffbd0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 4px 6px 0;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chip{flex:none;font:inherit;font-size:14px;font-weight:800;padding:8px 14px;background:#fff;color:#0a0a0a;border:2px solid #0a0a0a;box-shadow:3px 3px 0 #0a0a0a;cursor:pointer;border-radius:0}.chip[aria-pressed=true]{background:#0a0a0a;color:#FFE600}.chip:focus-visible,#q:focus-visible,a:focus-visible{outline:3px solid #FF3EA5;outline-offset:2px}
+.cnt{margin:4px 0 0;font-size:12px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px;align-items:start}.npc{padding:14px;scroll-margin-top:150px}.nh{display:flex;gap:10px;align-items:center;margin-bottom:8px}.av{width:42px;height:42px;display:grid;place-items:center;font-weight:900;font-size:20px;background:#1F5E63;color:#E8C56B;border:2px solid #0a0a0a;flex:none}.nh h3{margin:0;font-size:18px;font-weight:900}.nh small{font-weight:500;font-size:12px;color:#555}.loc{margin:2px 0 0;font-size:12px;color:#333}
+.trade{padding:10px 0;border-top:2px dashed #0a0a0a;scroll-margin-top:150px}.trade:target{background:#fffbd0;outline:3px solid #FF3EA5;outline-offset:2px}
+.swap{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:stretch}.it{padding:6px 10px;border:2px solid #0a0a0a;background:#FFFEF0;font-size:14px}.get{background:#d1fae5}.pend .get{background:#ffe4f1}.lbl{display:block;font-size:10.5px;font-weight:800;color:#555}.it b{display:block;font-weight:800}.it i{font-style:normal;font-size:13px;font-weight:700}.arw{align-self:center;font-size:20px;font-weight:900}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.tag{font-size:11.5px;font-weight:800;padding:2px 7px;border:2px solid #0a0a0a;background:#fff;display:inline-block}.tag.must{background:#FF3EA5;color:#fff}.tag.rec{background:#FFE600}.tag.tw{background:#5eead4}.tag.kr{background:#fff;border-style:dashed;color:#b0006a}
+.note{font-size:12.5px;margin:6px 0 0;line-height:1.5}.src{font-size:11px;margin:4px 0 0;color:#555}.src a{color:#555}
+.empty{font-weight:800;padding:20px;border:3px dashed #0a0a0a;text-align:center}.ft{font-size:12px;margin:34px 0 10px;line-height:1.7;color:#333}
+.tag.no{background:#e5e5e5;color:#555}
+.krx{margin:30px 0 0;border:3px solid #0a0a0a;background:#f0f0f0;box-shadow:6px 6px 0 #0a0a0a}.krx summary{cursor:pointer;padding:12px 14px;font-weight:900;font-size:16px;background:#0a0a0a;color:#fff;list-style:none}.krx summary::-webkit-details-marker{display:none}.krx summary::before{content:"▶ ";color:#FFE600}.krx[open] summary::before{content:"▼ "}.xi{font-size:12.5px;margin:10px 14px}.xrow{padding:0 14px 4px;opacity:.85}.xn{margin:10px 0 0;font-weight:900;font-size:14px}.trade-x{padding:8px 0 10px;border-bottom:2px dashed #999}.trade-x .get{background:#e5e5e5}
+[hidden]{display:none!important}
+@media(max-width:480px){.wrap{padding:12px 12px 24px}.hero h1{font-size:27px}.fav{width:46px;height:46px}.grid{grid-template-columns:1fr}.stats{gap:8px}.stats b{font-size:20px}.picks{grid-template-columns:1fr 1fr;gap:10px}.it{font-size:13.5px;padding:6px 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div class="wrap">
+<header class="hero"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" class="fav" aria-hidden="true">
+  <rect x="1.5" y="1.5" width="29" height="29" fill="#FFE600" stroke="#0A0A0A" stroke-width="3"/>
+  <path fill="#0A0A0A" d="M6.5 11.25h13.2l-3.05-3.05 1.45-1.45 5.55 5.55-5.55 5.55-1.45-1.45 3.05-3.05H6.5z"/>
+  <path fill="#FF3EA5" stroke="#0A0A0A" stroke-width=".8" d="M25.5 20.75H12.3l3.05 3.05-1.45 1.45-5.55-5.55 5.55-5.55 1.45 1.45-3.05 3.05h13.2z"/>
+</svg><div><p class="kicker">瑪奇 Mobile・台服 S1 聖騎士・11/25 開放</p><h1>艾明馬夏 以物易物</h1><p class="sub">付出 ⇄ 獲得，一頁看完。台服每日 06:00 重置，週次數每週一 06:00 重置（台灣時間）。</p></div></header>
+<div class="stats"><div><b>28</b><span>台服已確認</span></div><div><b>13</b><span>韓服限定（頁底）</span></div><div><b>06:00</b><span>台灣時間重置</span></div></div>
+<aside class="legend"><p><b class="tag tw">台服已確認</b> 台服客戶端資料或台服遊戲內截圖確認有這筆。</p><p><b class="tag no">台服無</b> 台服遊戲內確認沒有，收在頁面最下方。</p><p><b class="tag sc">伺服器共用</b> 同伺服器所有角色共用次數；<b class="tag sc">每角色</b> 每隻角色各自計算，分身越多越划算。</p></aside>
+<h2 class="ph">先換這幾筆</h2><div class="picks"><a class="pick" href="#t-galvin-rope"><b>結實的繩索 ×1</b><span>蓋維・分解的裝備零件 ×1,000<br>每週 1 次・伺服器共用</span></a><a class="pick" href="#t-osla-meteor"><b>隕鐵錠 ×1</b><span>歐絲拉・咖哩飯 ×2<br>每週 2 次・每角色</span></a><a class="pick" href="#t-elaine-soft"><b>柔軟原木 ×3</b><span>伊萊恩・最高級原木+ ×100<br>每日 1 次・每角色</span></a><a class="pick" href="#t-elaine-hard"><b>堅硬原木 ×3</b><span>伊萊恩・最高級原木+ ×100<br>每日 1 次・每角色</span></a><a class="pick" href="#t-aideren-silver"><b>銀合金錠 ×10</b><span>艾頓・鱸魚辣魚湯 ×1<br>每週 1 次・每角色</span></a></div>
+<div class="bar"><input id="q" type="search" placeholder="搜尋物品或 NPC，例如：隕鐵、黛蓮" aria-label="搜尋"><nav class="chips" aria-label="篩選">
+<button class="chip" data-f="all" aria-pressed="true">全部</button><button class="chip" data-f="must" aria-pressed="false">必換</button><button class="chip" data-f="rec" aria-pressed="false">推薦</button><button class="chip" data-f="daily" aria-pressed="false">每日</button><button class="chip" data-f="weekly" aria-pressed="false">每週</button><button class="chip" data-f="tw" aria-pressed="false">台服已確認</button></nav><p class="cnt">顯示 <b id="count">28</b> / 28 筆</p></div>
+<section class="area"><h2>艾明馬夏</h2><div class="grid"><article class="npc" id="npc-galvin"><header class="nh"><div class="av">蓋</div><div><h3>蓋維 <small>갈빈</small></h3><p class="loc">艾明馬夏・蓋維的物品管理所（店名依韓服直譯）</p></div></header><div class="trade" id="t-galvin-rope" data-tier="must" data-period="weekly" data-srv="tw" data-q="分解的裝備零件 結實的繩索 蓋維 분해된 장비 부품 튼튼한 밧줄">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>分解的裝備零件</b><i>×1,000</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>結實的繩索</b><i>×1</i></div></div>
+<div class="meta"><span class="tag must">必換</span><span class="tag lim">每週 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="note">省掉長莖→植物纖維→繩索→結實的繩索四段加工。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div></article><article class="npc" id="npc-gordon"><header class="nh"><div class="av">高</div><div><h3>高登 <small>고든</small></h3><p class="loc">艾明馬夏・高登的餐廳（店名依韓服直譯）</p></div></header><div class="trade" id="t-gordon-flour" data-tier="" data-period="weekly" data-srv="tw" data-q="稻米 麵粉 高登 쌀 밀가루">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>稻米</b><i>×30</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>麵粉</b><i>×10</i></div></div>
+<div class="meta"><span class="tag lim">每週 5 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-gordon-potato" data-tier="" data-period="weekly" data-srv="tw" data-q="發酵茶葉 厚實的馬鈴薯 高登 발효된 찻잎 묵직한 감자">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>發酵茶葉</b><i>×10</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>厚實的馬鈴薯</b><i>×5</i></div></div>
+<div class="meta"><span class="tag lim">每週 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="note">發酵茶葉要「茶葉→乾燥茶葉→發酵茶葉」多段加工。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div></article><article class="npc" id="npc-del"><header class="nh"><div class="av">黛</div><div><h3>黛兒 <small>델</small></h3><p class="loc">艾明馬夏・黛兒的花店（廣場旁）（店名依韓服直譯）</p></div></header><div class="trade" id="t-del-herb-0" data-tier="" data-period="daily" data-srv="tw" data-q="藍色繡球花 箭花 黛兒 파란 수국 화살꽃">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>藍色繡球花</b><i>×10</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>箭花</b><i>×10</i></div></div>
+<div class="meta"><span class="tag lim">每日 3 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">藍色繡球花在艾明馬夏東側湖邊釣魚場附近日常採集（韓服資料）。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-del-herb-1" data-tier="" data-period="daily" data-srv="tw" data-q="藍色繡球花 躲躲花 黛兒 파란 수국 숨숨꽃">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>藍色繡球花</b><i>×10</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>躲躲花</b><i>×10</i></div></div>
+<div class="meta"><span class="tag lim">每日 3 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-del-herb-2" data-tier="" data-period="daily" data-srv="tw" data-q="藍色繡球花 傷痕花 黛兒 파란 수국 생채기꽃">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>藍色繡球花</b><i>×10</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>傷痕花</b><i>×10</i></div></div>
+<div class="meta"><span class="tag lim">每日 3 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-del-herb-3" data-tier="" data-period="daily" data-srv="tw" data-q="藍色繡球花 鎮靜草 黛兒 파란 수국 진정초">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>藍色繡球花</b><i>×10</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>鎮靜草</b><i>×10</i></div></div>
+<div class="meta"><span class="tag lim">每日 3 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-del-bouquet" data-tier="" data-period="daily" data-srv="tw" data-q="黏土 禮物用花束 黛兒 점토 선물용 꽃다발">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>黏土</b><i>×100</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>禮物用花束</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每日 1 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">花束可拿去找唐娜換聖水。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div></article><article class="npc" id="npc-delen"><header class="nh"><div class="av">黛</div><div><h3>黛蓮 <small>델렌</small></h3><p class="loc">艾明馬夏・黛蓮的雜貨店（店名依韓服直譯）</p></div></header><div class="trade" id="t-delen-leather" data-tier="rec" data-period="weekly" data-srv="tw" data-q="南瓜湯 最高級皮革+ 黛蓮 호박 수프 최상급 가죽+">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>南瓜湯</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級皮革+</b><i>×1</i></div></div>
+<div class="meta"><span class="tag rec">推薦</span><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">台服黛蓮的皮革／木材都是用南瓜湯換；韓服另有燕麥營養粥→特級皮革、花園沙拉→特級木材，台服沒有。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div><div class="trade" id="t-delen-wood" data-tier="rec" data-period="weekly" data-srv="tw" data-q="南瓜湯 最高級木材+ 黛蓮 호박 수프 최상급 목재+">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>南瓜湯</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級木材+</b><i>×1</i></div></div>
+<div class="meta"><span class="tag rec">推薦</span><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">與皮革分開計次。台服黛蓮的皮革／木材都是用南瓜湯換；韓服另有燕麥營養粥→特級皮革、花園沙拉→特級木材，台服沒有。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div><div class="trade" id="t-delen-mana" data-tier="" data-period="weekly" data-srv="tw" data-q="生命的魔力石 變形的魔力石 黛蓮 생명의 마나석 변형의 마나석">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>生命的魔力石</b><i>×7</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>變形的魔力石</b><i>×7</i></div></div>
+<div class="meta"><span class="tag lim">每週 5 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div><div class="trade" id="t-delen-deco" data-tier="" data-period="weekly" data-srv="tw" data-q="南瓜湯 裝飾製作零件+ 黛蓮  ">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>南瓜湯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>裝飾製作零件+</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div><div class="trade" id="t-delen-deco-hi" data-tier="" data-period="weekly" data-srv="tw" data-q="綠茶可麗餅蛋糕 高級裝飾製作零件 黛蓮  ">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>綠茶可麗餅蛋糕</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>高級裝飾製作零件</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每週 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></article><article class="npc" id="npc-donna"><header class="nh"><div class="av">唐</div><div><h3>唐娜 <small>도나</small></h3><p class="loc">艾明馬夏・唐娜的奉獻所（教堂）（店名依韓服直譯）</p></div></header><div class="trade" id="t-donna-box" data-tier="" data-period="weekly" data-srv="tw" data-q="南瓜派 聖水組合箱（聖水×10） 唐娜 호박 파이 성수 묶음 상자">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>南瓜派</b><i>×3</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>聖水組合箱（聖水×10）</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="note">材料成本接近打平。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-donna-water" data-tier="" data-period="weekly" data-srv="tw" data-q="禮物用花束 聖水 唐娜 선물용 꽃다발 성수">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>禮物用花束</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>聖水</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="note">搭配黛兒的黏土換花束。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div></article><article class="npc" id="npc-eleanor"><header class="nh"><div class="av">艾</div><div><h3>艾莉娜 <small>엘레노아</small></h3><p class="loc">艾明馬夏・艾莉娜的服飾店（店名依韓服直譯）</p></div></header><div class="trade" id="t-eleanor-cloth" data-tier="rec" data-period="weekly" data-srv="tw" data-q="綠茶可麗餅蛋糕 最高級布料+ 艾莉娜 녹차 크레이프 케이크 최상급 옷감+">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>綠茶可麗餅蛋糕</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級布料+</b><i>×1</i></div></div>
+<div class="meta"><span class="tag rec">推薦</span><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">台服艾莉娜唯一的以物易物（每週 2 次、每角色）。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div></article><article class="npc" id="npc-osla"><header class="nh"><div class="av">歐</div><div><h3>歐絲拉 <small>오슬라</small></h3><p class="loc">艾明馬夏・歐絲拉的武器店（店名依韓服直譯）</p></div></header><div class="trade" id="t-osla-iron" data-tier="" data-period="weekly" data-srv="tw" data-q="咖哩飯 鐵錠 歐絲拉 카레라이스 철괴">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>咖哩飯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>鐵錠</b><i>×5</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">跟隕鐵錠分開計次。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div><div class="trade" id="t-osla-meteor" data-tier="must" data-period="weekly" data-srv="tw" data-q="咖哩飯 隕鐵錠 歐絲拉 카레라이스 운철괴">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>咖哩飯</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>隕鐵錠</b><i>×1</i></div></div>
+<div class="meta"><span class="tag must">必換</span><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">S1 新材料。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div></article><article class="npc" id="npc-craig"><header class="nh"><div class="av">克</div><div><h3>克雷格 <small>크레이그</small></h3><p class="loc">艾明馬夏・克雷格的騎士團補給所（兼魔物討伐證明商店）（店名依韓服直譯）</p></div></header><div class="trade" id="t-craig-bandage-0" data-tier="" data-period="daily" data-srv="tw" data-q="金銀辣魚湯 最高級耐熱繃帶 克雷格 금은 매운탕 최상급 붕대">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>金銀辣魚湯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級耐熱繃帶</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每日 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="note">五種各自計次。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-craig-bandage-1" data-tier="" data-period="daily" data-srv="tw" data-q="金銀辣魚湯 最高級防寒繃帶 克雷格 금은 매운탕 최상급 붕대">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>金銀辣魚湯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級防寒繃帶</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每日 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-craig-bandage-2" data-tier="" data-period="daily" data-srv="tw" data-q="金銀辣魚湯 最高級絕緣繃帶 克雷格 금은 매운탕 최상급 붕대">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>金銀辣魚湯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級絕緣繃帶</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每日 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-craig-bandage-3" data-tier="" data-period="daily" data-srv="tw" data-q="金銀辣魚湯 最高級祝福繃帶 克雷格 금은 매운탕 최상급 붕대">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>金銀辣魚湯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級祝福繃帶</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每日 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div><div class="trade" id="t-craig-bandage-4" data-tier="" data-period="daily" data-srv="tw" data-q="金銀辣魚湯 最高級封印繃帶 克雷格 금은 매운탕 최상급 붕대">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>金銀辣魚湯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級封印繃帶</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每日 1 次</span><span class="tag sc">伺服器共用</span><span class="tag tw">台服已確認</span></div>
+<p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a></p></div></article><article class="npc" id="npc-aidan"><header class="nh"><div class="av">艾</div><div><h3>艾德翰 <small>아이던</small></h3><p class="loc">艾明馬夏・艾德翰的徽章商店（店名依韓服直譯）</p></div></header><div class="trade" id="t-aidan-master" data-tier="" data-period="unknown" data-srv="tw" data-q="職業大師勳章 大師徽章 艾德翰  ">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>職業大師勳章</b><i>×5</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>大師徽章</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">次數未公布</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">角色 85 級＋通關「躍進的證明」＋職業 65 級才能用。每個職業各有一款大師徽章；韓服資料無次數限制，台服官方沒寫。</p><p class="src">來源：<a href="https://forum.gamer.com.tw/C.php?bsn=32564&amp;snA=3637" target="_blank" rel="noopener">台服 11/25 更新日誌</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a></p></div></article></div></section><section class="area"><h2>山米爾平原</h2><div class="grid"><article class="npc" id="npc-elaine"><header class="nh"><div class="av">伊</div><div><h3>伊萊恩 <small>일레인</small></h3><p class="loc">山米爾平原・臨時營地（伊萊恩的雜貨店）（店名依韓服直譯）</p></div></header><div class="trade" id="t-elaine-leather" data-tier="" data-period="daily" data-srv="tw" data-q="隕鐵礦石 皮革+ 伊萊恩 운철 광석 가죽+">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>隕鐵礦石</b><i>×100</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>皮革+</b><i>×3</i></div></div>
+<div class="meta"><span class="tag lim">每日 1 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">台服截圖：購買 0/1，19 小時後補貨（=每日 06:00 重置）。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div><div class="trade" id="t-elaine-soft" data-tier="must" data-period="daily" data-srv="tw" data-q="最高級原木+ 柔軟原木 伊萊恩 최상급 통나무+ 부드러운 통나무">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>最高級原木+</b><i>×100</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>柔軟原木</b><i>×3</i></div></div>
+<div class="meta"><span class="tag must">必換</span><span class="tag lim">每日 1 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">舊頁面誤寫成兩筆堅硬原木，其實一筆是柔軟原木。 台服截圖：購買 0/1，19 小時後補貨（=每日 06:00 重置）。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div><div class="trade" id="t-elaine-hard" data-tier="must" data-period="daily" data-srv="tw" data-q="最高級原木+ 堅硬原木 伊萊恩 최상급 통나무+ 단단한 통나무">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>最高級原木+</b><i>×100</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>堅硬原木</b><i>×3</i></div></div>
+<div class="meta"><span class="tag must">必換</span><span class="tag lim">每日 1 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">台服截圖：購買 0/1，19 小時後補貨（=每日 06:00 重置）。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<span>台服遊戲內截圖</span></p></div></article></div></section><section class="area"><h2>班克爾・S1 相關</h2><div class="grid"><article class="npc" id="npc-aideren"><header class="nh"><div class="av">艾</div><div><h3>艾頓 <small>아이데른</small></h3><p class="loc">班克爾・艾頓的鐵匠鋪（店名依韓服直譯）</p></div></header><div class="trade" id="t-aideren-silver" data-tier="must" data-period="weekly" data-srv="tw" data-q="鱸魚辣魚湯 銀合金錠 艾頓 농어 매운탕 은합금괴">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>鱸魚辣魚湯</b><i>×1</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>銀合金錠</b><i>×10</i></div></div>
+<div class="meta"><span class="tag must">必換</span><span class="tag lim">每週 1 次</span><span class="tag sc">每角色</span><span class="tag tw">台服已確認</span></div>
+<p class="note">每角色一次，分身越多越划算。</p><p class="src">來源：<a href="https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json" target="_blank" rel="noopener">MabiRoutine（台服客戶端資料）</a>・<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://mabinogimobile.nipponhashi.com/barter/" target="_blank" rel="noopener">瑪奇Mobile Wiki DB</a></p></div></article></div></section><p id="empty" class="empty" hidden>這個條件下沒有交換，換個篩選或關鍵字看看。</p><details class="krx"><summary>韓服限定（台服目前沒有）・13 筆</summary><p class="xi">以下交換只在韓服有，台服遊戲內已確認沒有，列出來供對照。</p><div class="xrow"><p class="xn">黛蓮</p><div class="trade-x" id="t-delen-s-leather" data-tier="" data-period="weekly" data-srv="tw" data-q="燕麥營養粥 特級皮革 黛蓮 오트밀 영양죽 특급 가죽">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>燕麥營養粥</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>特級皮革</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服黛蓮沒有這筆；台服皮革是南瓜湯×2→最高級皮革+。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">黛蓮</p><div class="trade-x" id="t-delen-s-wood" data-tier="" data-period="weekly" data-srv="tw" data-q="花園沙拉 特級木材 黛蓮 가든 샐러드 특급 목재">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>花園沙拉</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>特級木材</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服黛蓮沒有這筆；台服木材是南瓜湯×2→最高級木材+。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">艾莉娜</p><div class="trade-x" id="t-eleanor-wool-0" data-tier="" data-period="weekly" data-srv="tw" data-q="布料 高級羊毛 艾莉娜 옷감 상급 양털">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>布料</b><i>×4</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>高級羊毛</b><i>×50</i></div></div>
+<div class="meta"><span class="tag lim">每週 1 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服艾莉娜沒有這筆。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">艾莉娜</p><div class="trade-x" id="t-eleanor-wool-1" data-tier="" data-period="weekly" data-srv="tw" data-q="布料+ 高級羊毛+ 艾莉娜 옷감+ 상급 양털+">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>布料+</b><i>×4</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>高級羊毛+</b><i>×50</i></div></div>
+<div class="meta"><span class="tag lim">每週 1 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服艾莉娜沒有這筆。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">艾莉娜</p><div class="trade-x" id="t-eleanor-wool-2" data-tier="" data-period="weekly" data-srv="tw" data-q="高級布料 最高級羊毛 艾莉娜 상급 옷감 최상급 양털">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>高級布料</b><i>×4</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級羊毛</b><i>×50</i></div></div>
+<div class="meta"><span class="tag lim">每週 1 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服艾莉娜沒有這筆。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">艾莉娜</p><div class="trade-x" id="t-eleanor-s-cloth" data-tier="" data-period="weekly" data-srv="tw" data-q="甜苦布丁 特級布料 艾莉娜 달콤쌉쌀 푸딩 특급 옷감">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>甜苦布丁</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>特級布料</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服艾莉娜沒有這筆；台服布料是綠茶可麗餅蛋糕×2→最高級布料+。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">艾莉娜</p><div class="trade-x" id="t-eleanor-s-silk" data-tier="" data-period="weekly" data-srv="tw" data-q="堅果巧克力餅乾 特級絲綢 艾莉娜 넛츠 초코 비스킷 특급 실크">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>堅果巧克力餅乾</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>特級絲綢</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服艾莉娜沒有這筆。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">歐絲拉</p><div class="trade-x" id="t-osla-platinum" data-tier="" data-period="weekly" data-srv="tw" data-q="香辣甜椒燉菜 白金鋼錠 歐絲拉 매콤 파프리카 스튜 백금강괴">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>香辣甜椒燉菜</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>白金鋼錠</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服歐絲拉只有兩筆，都是用咖哩飯換。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">佛瑞哲</p><div class="trade-x" id="t-fraser-feast" data-tier="" data-period="weekly" data-srv="tw" data-q="宴會材料：不滅之火 宴會材料：席捲狂風 佛瑞哲 만찬 재료: 꺼지지 않는 불 만찬 재료: 휘몰아치는 바람">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>宴會材料：不滅之火</b><i>×3</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>宴會材料：席捲狂風</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 2 次</span><span class="tag sc">伺服器共用</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服佛瑞哲沒有以物易物分頁，只賣材料和甜點（金幣）。</p><p class="src">來源：<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키（韓服）</a>・<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">安格妮絲</p><div class="trade-x" id="t-agnes-pot1" data-tier="" data-period="none" data-srv="tw" data-q="恢復藥水 高級恢復藥水 安格妮絲 회복 물약 상급 회복 물약">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>恢復藥水</b><i>×2</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>高級恢復藥水</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">不限次數</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服安格妮絲沒有以物易物分頁。</p><p class="src">來源：<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">安格妮絲</p><div class="trade-x" id="t-agnes-pot2" data-tier="" data-period="none" data-srv="tw" data-q="高級恢復藥水 最高級恢復藥水 安格妮絲 상급 회복 물약 최상급 회복 물약">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>高級恢復藥水</b><i>×3</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>最高級恢復藥水</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">不限次數</span><span class="tag sc">每角色</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服安格妮絲沒有以物易物分頁。</p><p class="src">來源：<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">安格妮絲</p><div class="trade-x" id="t-agnes-pot3" data-tier="" data-period="weekly" data-srv="tw" data-q="最高級恢復藥水 卓越恢復藥水 安格妮絲 최상급 회복 물약 뛰어난 회복 물약">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>最高級恢復藥水</b><i>×10</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>卓越恢復藥水</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 20 次</span><span class="tag sc">伺服器共用</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服安格妮絲沒有以物易物分頁。</p><p class="src">來源：<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div><div class="xrow"><p class="xn">安格妮絲</p><div class="trade-x" id="t-agnes-pot4" data-tier="" data-period="weekly" data-srv="tw" data-q="卓越恢復藥水 卓越恢復藥水S 安格妮絲 뛰어난 회복 물약 뛰어난 회복 물약S">
+<div class="swap"><div class="it give"><span class="lbl">付出</span><b>卓越恢復藥水</b><i>×3</i></div><div class="arw" aria-label="換成">⇄</div><div class="it get"><span class="lbl">獲得</span><b>卓越恢復藥水S</b><i>×1</i></div></div>
+<div class="meta"><span class="tag lim">每週 5 次</span><span class="tag sc">伺服器共用</span><span class="tag no">台服無</span></div>
+<p class="note">韓服限定。台服安格妮絲沒有以物易物分頁。</p><p class="src">來源：<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul（韓服）</a>・<span>台服遊戲內截圖</span></p></div></div></details>
+<footer class="ft"><p>資料核對：2026/11/30（台灣時間）。主要來源：<a href="https://github.com/kevin940726/mabiroutine" target="_blank" rel="noopener">MabiRoutine 台服資料</a>、<a href="https://forum.gamer.com.tw/C.php?bsn=32564&amp;snA=3637" target="_blank" rel="noopener">台服 11/25 更新日誌</a>、<a href="https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90" target="_blank" rel="noopener">나무위키</a>、<a href="https://moppul.co.kr/barter" target="_blank" rel="noopener">moppul</a>、<a href="https://mabinogimobile.nipponhashi.com/" target="_blank" rel="noopener">瑪奇Mobile Wiki DB</a>。</p><p>NPC 店名依韓服直譯，台服店名可能不同。非官方粉絲整理，與 NEXON／devCAT 無關，一切以遊戲內為準。</p></footer>
+</div><script>
+let f='all',q='';const T=[...document.querySelectorAll('.trade')];
+function apply(){let n=0;T.forEach(t=>{const okf=f=='all'||t.dataset.tier==f||t.dataset.period==f||t.dataset.srv==f;const okq=!q||t.dataset.q.toLowerCase().includes(q);t.hidden=!(okf&&okq);if(!t.hidden)n++});
+document.querySelectorAll('.npc').forEach(c=>c.hidden=!c.querySelector('.trade:not([hidden])'));document.querySelectorAll('.area').forEach(s=>s.hidden=!s.querySelector('.npc:not([hidden])'));document.getElementById('empty').hidden=n>0;document.getElementById('count').textContent=n}
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{f=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));apply()}));
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();apply()});apply();
+</script></body></html>

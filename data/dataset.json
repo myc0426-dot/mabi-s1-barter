@@ -1,0 +1,1086 @@
+{
+ "meta": {
+  "title": "瑪奇Mobile 艾明馬夏以物易物（台服 S1）",
+  "checked": "2026-11-30",
+  "tw_open": "2026-11-25",
+  "reset": "台服每日 06:00（台灣時間）重置；週次數每週一 06:00 重置",
+  "scope_note": "server = 同伺服器所有角色共用（遊戲內標「伺服器」）；character = 每個角色各自計次",
+  "server_note": "tw_status：台服已確認＝台服客戶端資料或台服遊戲內截圖有；台服未確認（韓服有）＝韓服現行表有、台服還沒找到資料；台服無＝台服遊戲內截圖確認沒有這筆（韓服限定）。",
+  "sources": {
+   "tw_client": "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+   "kr_namu": "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+   "tw_patchnote": "https://forum.gamer.com.tw/C.php?bsn=32564&snA=3637",
+   "tw_patch_mirror": "https://mabinogimobile.nipponhashi.com/patches/",
+   "nh_npcs": "https://mabinogimobile.nipponhashi.com/npcs/",
+   "old_inven": "https://www.inven.co.kr/board/mabimo/6366/583"
+  }
+ },
+ "npcs": {
+  "galvin": {
+   "zh": "蓋維",
+   "ko": "갈빈",
+   "loc": "艾明馬夏・蓋維的物品管理所（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://forum.gamer.com.tw/C.php?bsn=32564&snA=3637",
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json"
+   ],
+   "name_conf": "high"
+  },
+  "gordon": {
+   "zh": "高登",
+   "ko": "고든",
+   "loc": "艾明馬夏・高登的餐廳（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://mabinogimobile.nipponhashi.com/npcs/"
+   ],
+   "name_conf": "med"
+  },
+  "del": {
+   "zh": "黛兒",
+   "ko": "델",
+   "loc": "艾明馬夏・黛兒的花店（廣場旁）（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://mabinogimobile.nipponhashi.com/npcs/"
+   ],
+   "name_conf": "med"
+  },
+  "delen": {
+   "zh": "黛蓮",
+   "ko": "델렌",
+   "loc": "艾明馬夏・黛蓮的雜貨店（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://mabinogimobile.nipponhashi.com/npcs/"
+   ],
+   "name_conf": "med"
+  },
+  "donna": {
+   "zh": "唐娜",
+   "ko": "도나",
+   "loc": "艾明馬夏・唐娜的奉獻所（教堂）（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json"
+   ],
+   "name_conf": "med"
+  },
+  "eleanor": {
+   "zh": "艾莉娜",
+   "ko": "엘레노아",
+   "loc": "艾明馬夏・艾莉娜的服飾店（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://mabinogimobile.nipponhashi.com/npcs/"
+   ],
+   "name_conf": "med"
+  },
+  "osla": {
+   "zh": "歐絲拉",
+   "ko": "오슬라",
+   "loc": "艾明馬夏・歐絲拉的武器店（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://mabinogimobile.nipponhashi.com/npcs/"
+   ],
+   "name_conf": "med"
+  },
+  "craig": {
+   "zh": "克雷格",
+   "ko": "크레이그",
+   "loc": "艾明馬夏・克雷格的騎士團補給所（兼魔物討伐證明商店）（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json"
+   ],
+   "name_conf": "med"
+  },
+  "fraser": {
+   "zh": "佛瑞哲",
+   "ko": "프레이저",
+   "loc": "艾明馬夏・佛瑞哲的甜點咖啡廳（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://forum.gamer.com.tw/C.php?bsn=32564&snA=3637",
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json"
+   ],
+   "name_conf": "high"
+  },
+  "aidan": {
+   "zh": "艾德翰",
+   "ko": "아이던",
+   "loc": "艾明馬夏・艾德翰的徽章商店（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://forum.gamer.com.tw/C.php?bsn=32564&snA=3637"
+   ],
+   "name_conf": "high"
+  },
+  "elaine": {
+   "zh": "伊萊恩",
+   "ko": "일레인",
+   "loc": "山米爾平原・臨時營地（伊萊恩的雜貨店）（店名依韓服直譯）",
+   "area": "sen",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "name_conf": "med"
+  },
+  "agnes": {
+   "zh": "安格妮絲",
+   "ko": "아그네스",
+   "loc": "艾明馬夏・安格妮絲的治療所（店名依韓服直譯）",
+   "area": "emain",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json"
+   ],
+   "name_conf": "med"
+  },
+  "aideren": {
+   "zh": "艾頓",
+   "ko": "아이데른",
+   "loc": "班克爾・艾頓的鐵匠鋪（店名依韓服直譯）",
+   "area": "other",
+   "name_src": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://mabinogimobile.nipponhashi.com/npcs/"
+   ],
+   "name_conf": "med"
+  }
+ },
+ "trades": [
+  {
+   "id": "galvin-rope",
+   "npc": "galvin",
+   "give": "分解的裝備零件",
+   "give_qty": 1000,
+   "get": "結實的繩索",
+   "get_qty": 1,
+   "times": 1,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "must",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "省掉長莖→植物纖維→繩索→結實的繩索四段加工。",
+   "ko_give": "분해된 장비 부품",
+   "ko_get": "튼튼한 밧줄",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "gordon-flour",
+   "npc": "gordon",
+   "give": "稻米",
+   "give_qty": 30,
+   "get": "麵粉",
+   "get_qty": 10,
+   "times": 5,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "쌀",
+   "ko_get": "밀가루",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "gordon-potato",
+   "npc": "gordon",
+   "give": "發酵茶葉",
+   "give_qty": 10,
+   "get": "厚實的馬鈴薯",
+   "get_qty": 5,
+   "times": 1,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "發酵茶葉要「茶葉→乾燥茶葉→發酵茶葉」多段加工。",
+   "ko_give": "발효된 찻잎",
+   "ko_get": "묵직한 감자",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "del-herb-0",
+   "npc": "del",
+   "give": "藍色繡球花",
+   "give_qty": 10,
+   "get": "箭花",
+   "get_qty": 10,
+   "times": 3,
+   "period": "daily",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "藍色繡球花在艾明馬夏東側湖邊釣魚場附近日常採集（韓服資料）。",
+   "ko_give": "파란 수국",
+   "ko_get": "화살꽃",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "del-herb-1",
+   "npc": "del",
+   "give": "藍色繡球花",
+   "give_qty": 10,
+   "get": "躲躲花",
+   "get_qty": 10,
+   "times": 3,
+   "period": "daily",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "파란 수국",
+   "ko_get": "숨숨꽃",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "del-herb-2",
+   "npc": "del",
+   "give": "藍色繡球花",
+   "give_qty": 10,
+   "get": "傷痕花",
+   "get_qty": 10,
+   "times": 3,
+   "period": "daily",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "파란 수국",
+   "ko_get": "생채기꽃",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "del-herb-3",
+   "npc": "del",
+   "give": "藍色繡球花",
+   "give_qty": 10,
+   "get": "鎮靜草",
+   "get_qty": 10,
+   "times": 3,
+   "period": "daily",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "파란 수국",
+   "ko_get": "진정초",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "del-bouquet",
+   "npc": "del",
+   "give": "黏土",
+   "give_qty": 100,
+   "get": "禮物用花束",
+   "get_qty": 1,
+   "times": 1,
+   "period": "daily",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "花束可拿去找唐娜換聖水。",
+   "ko_give": "점토",
+   "ko_get": "선물용 꽃다발",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "delen-leather",
+   "npc": "delen",
+   "give": "南瓜湯",
+   "give_qty": 2,
+   "get": "最高級皮革+",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "rec",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "台服黛蓮的皮革／木材都是用南瓜湯換；韓服另有燕麥營養粥→特級皮革、花園沙拉→特級木材，台服沒有。",
+   "ko_give": "호박 수프",
+   "ko_get": "최상급 가죽+",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "delen-wood",
+   "npc": "delen",
+   "give": "南瓜湯",
+   "give_qty": 2,
+   "get": "最高級木材+",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "rec",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "與皮革分開計次。台服黛蓮的皮革／木材都是用南瓜湯換；韓服另有燕麥營養粥→特級皮革、花園沙拉→特級木材，台服沒有。",
+   "ko_give": "호박 수프",
+   "ko_get": "최상급 목재+",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "delen-mana",
+   "npc": "delen",
+   "give": "生命的魔力石",
+   "give_qty": 7,
+   "get": "變形的魔力石",
+   "get_qty": 7,
+   "times": 5,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "생명의 마나석",
+   "ko_get": "변형의 마나석",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "delen-deco",
+   "npc": "delen",
+   "give": "南瓜湯",
+   "give_qty": 1,
+   "get": "裝飾製作零件+",
+   "get_qty": 3,
+   "times": 2,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "",
+   "ko_get": "",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "delen-deco-hi",
+   "npc": "delen",
+   "give": "綠茶可麗餅蛋糕",
+   "give_qty": 2,
+   "get": "高級裝飾製作零件",
+   "get_qty": 3,
+   "times": 1,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "",
+   "ko_get": "",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "delen-s-leather",
+   "npc": "delen",
+   "give": "燕麥營養粥",
+   "give_qty": 2,
+   "get": "特級皮革",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服黛蓮沒有這筆；台服皮革是南瓜湯×2→最高級皮革+。",
+   "ko_give": "오트밀 영양죽",
+   "ko_get": "특급 가죽",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "delen-s-wood",
+   "npc": "delen",
+   "give": "花園沙拉",
+   "give_qty": 2,
+   "get": "特級木材",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）",
+    "台服遊戲內截圖（2026-11-30，黛蓮的雜貨店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服黛蓮沒有這筆；台服木材是南瓜湯×2→最高級木材+。",
+   "ko_give": "가든 샐러드",
+   "ko_get": "특급 목재",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "donna-box",
+   "npc": "donna",
+   "give": "南瓜派",
+   "give_qty": 3,
+   "get": "聖水組合箱（聖水×10）",
+   "get_qty": 1,
+   "times": 1,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "材料成本接近打平。",
+   "ko_give": "호박 파이",
+   "ko_get": "성수 묶음 상자",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "donna-water",
+   "npc": "donna",
+   "give": "禮物用花束",
+   "give_qty": 1,
+   "get": "聖水",
+   "get_qty": 1,
+   "times": 1,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "搭配黛兒的黏土換花束。",
+   "ko_give": "선물용 꽃다발",
+   "ko_get": "성수",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "eleanor-cloth",
+   "npc": "eleanor",
+   "give": "綠茶可麗餅蛋糕",
+   "give_qty": 2,
+   "get": "最高級布料+",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "rec",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30，艾莉娜的服飾店・以物易物分頁，只有 1 筆，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "台服艾莉娜唯一的以物易物（每週 2 次、每角色）。",
+   "ko_give": "녹차 크레이프 케이크",
+   "ko_get": "최상급 옷감+",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "eleanor-wool-0",
+   "npc": "eleanor",
+   "give": "布料",
+   "give_qty": 4,
+   "get": "高級羊毛",
+   "get_qty": 50,
+   "times": 1,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，艾莉娜的服飾店・以物易物分頁，只有 1 筆，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服艾莉娜沒有這筆。",
+   "ko_give": "옷감",
+   "ko_get": "상급 양털",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "eleanor-wool-1",
+   "npc": "eleanor",
+   "give": "布料+",
+   "give_qty": 4,
+   "get": "高級羊毛+",
+   "get_qty": 50,
+   "times": 1,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，艾莉娜的服飾店・以物易物分頁，只有 1 筆，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服艾莉娜沒有這筆。",
+   "ko_give": "옷감+",
+   "ko_get": "상급 양털+",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "eleanor-wool-2",
+   "npc": "eleanor",
+   "give": "高級布料",
+   "give_qty": 4,
+   "get": "最高級羊毛",
+   "get_qty": 50,
+   "times": 1,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，艾莉娜的服飾店・以物易物分頁，只有 1 筆，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服艾莉娜沒有這筆。",
+   "ko_give": "상급 옷감",
+   "ko_get": "최상급 양털",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "eleanor-s-cloth",
+   "npc": "eleanor",
+   "give": "甜苦布丁",
+   "give_qty": 2,
+   "get": "特級布料",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，艾莉娜的服飾店・以物易物分頁，只有 1 筆，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服艾莉娜沒有這筆；台服布料是綠茶可麗餅蛋糕×2→最高級布料+。",
+   "ko_give": "달콤쌉쌀 푸딩",
+   "ko_get": "특급 옷감",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "eleanor-s-silk",
+   "npc": "eleanor",
+   "give": "堅果巧克力餅乾",
+   "give_qty": 2,
+   "get": "特級絲綢",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，艾莉娜的服飾店・以物易物分頁，只有 1 筆，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服艾莉娜沒有這筆。",
+   "ko_give": "넛츠 초코 비스킷",
+   "ko_get": "특급 실크",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "osla-iron",
+   "npc": "osla",
+   "give": "咖哩飯",
+   "give_qty": 1,
+   "get": "鐵錠",
+   "get_qty": 5,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30，歐絲拉的武器店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "跟隕鐵錠分開計次。",
+   "ko_give": "카레라이스",
+   "ko_get": "철괴",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "osla-meteor",
+   "npc": "osla",
+   "give": "咖哩飯",
+   "give_qty": 2,
+   "get": "隕鐵錠",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "must",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30，歐絲拉的武器店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "S1 新材料。",
+   "ko_give": "카레라이스",
+   "ko_get": "운철괴",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "osla-platinum",
+   "npc": "osla",
+   "give": "香辣甜椒燉菜",
+   "give_qty": 2,
+   "get": "白金鋼錠",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，歐絲拉的武器店・以物易物分頁，6 天後補貨＝每週）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服歐絲拉只有兩筆，都是用咖哩飯換。",
+   "ko_give": "매콤 파프리카 스튜",
+   "ko_get": "백금강괴",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "craig-bandage-0",
+   "npc": "craig",
+   "give": "金銀辣魚湯",
+   "give_qty": 1,
+   "get": "最高級耐熱繃帶",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "五種各自計次。",
+   "ko_give": "금은 매운탕",
+   "ko_get": "최상급 붕대",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "craig-bandage-1",
+   "npc": "craig",
+   "give": "金銀辣魚湯",
+   "give_qty": 1,
+   "get": "最高級防寒繃帶",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "금은 매운탕",
+   "ko_get": "최상급 붕대",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "craig-bandage-2",
+   "npc": "craig",
+   "give": "金銀辣魚湯",
+   "give_qty": 1,
+   "get": "最高級絕緣繃帶",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "금은 매운탕",
+   "ko_get": "최상급 붕대",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "craig-bandage-3",
+   "npc": "craig",
+   "give": "金銀辣魚湯",
+   "give_qty": 1,
+   "get": "最高級祝福繃帶",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "금은 매운탕",
+   "ko_get": "최상급 붕대",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "craig-bandage-4",
+   "npc": "craig",
+   "give": "金銀辣魚湯",
+   "give_qty": 1,
+   "get": "最高級封印繃帶",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "server",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90"
+   ],
+   "confidence": "high",
+   "note": "",
+   "ko_give": "금은 매운탕",
+   "ko_get": "최상급 붕대",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "fraser-feast",
+   "npc": "fraser",
+   "give": "宴會材料：不滅之火",
+   "give_qty": 3,
+   "get": "宴會材料：席捲狂風",
+   "get_qty": 1,
+   "times": 2,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，佛瑞哲的甜點咖啡館：沒有以物易物分頁）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服佛瑞哲沒有以物易物分頁，只賣材料和甜點（金幣）。",
+   "ko_give": "만찬 재료: 꺼지지 않는 불",
+   "ko_get": "만찬 재료: 휘몰아치는 바람",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "agnes-pot1",
+   "npc": "agnes",
+   "give": "恢復藥水",
+   "give_qty": 2,
+   "get": "高級恢復藥水",
+   "get_qty": 1,
+   "times": null,
+   "period": "none",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，安格妮絲的治療所：沒有以物易物分頁）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服安格妮絲沒有以物易物分頁。",
+   "ko_give": "회복 물약",
+   "ko_get": "상급 회복 물약",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "agnes-pot2",
+   "npc": "agnes",
+   "give": "高級恢復藥水",
+   "give_qty": 3,
+   "get": "最高級恢復藥水",
+   "get_qty": 1,
+   "times": null,
+   "period": "none",
+   "scope": "character",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，安格妮絲的治療所：沒有以物易物分頁）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服安格妮絲沒有以物易物分頁。",
+   "ko_give": "상급 회복 물약",
+   "ko_get": "최상급 회복 물약",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "agnes-pot3",
+   "npc": "agnes",
+   "give": "最高級恢復藥水",
+   "give_qty": 10,
+   "get": "卓越恢復藥水",
+   "get_qty": 1,
+   "times": 20,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，安格妮絲的治療所：沒有以物易物分頁）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服安格妮絲沒有以物易物分頁。",
+   "ko_give": "최상급 회복 물약",
+   "ko_get": "뛰어난 회복 물약",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "agnes-pot4",
+   "npc": "agnes",
+   "give": "卓越恢復藥水",
+   "give_qty": 3,
+   "get": "卓越恢復藥水S",
+   "get_qty": 1,
+   "times": 5,
+   "period": "weekly",
+   "scope": "server",
+   "tier": "",
+   "server": "KR",
+   "sources": [
+    "https://moppul.co.kr/barter",
+    "台服遊戲內截圖（2026-11-30，安格妮絲的治療所：沒有以物易物分頁）"
+   ],
+   "confidence": "high",
+   "note": "韓服限定。台服安格妮絲沒有以物易物分頁。",
+   "ko_give": "뛰어난 회복 물약",
+   "ko_get": "뛰어난 회복 물약S",
+   "tw_status": "台服無"
+  },
+  {
+   "id": "aidan-master",
+   "npc": "aidan",
+   "give": "職業大師勳章",
+   "give_qty": 5,
+   "get": "大師徽章",
+   "get_qty": 1,
+   "times": null,
+   "period": "unknown",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://forum.gamer.com.tw/C.php?bsn=32564&snA=3637",
+    "https://moppul.co.kr/barter"
+   ],
+   "confidence": "high",
+   "note": "角色 85 級＋通關「躍進的證明」＋職業 65 級才能用。每個職業各有一款大師徽章；韓服資料無次數限制，台服官方沒寫。",
+   "ko_give": "",
+   "ko_get": "",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "elaine-leather",
+   "npc": "elaine",
+   "give": "隕鐵礦石",
+   "give_qty": 100,
+   "get": "皮革+",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "character",
+   "tier": "",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30 11:19 台灣時間）"
+   ],
+   "confidence": "high",
+   "note": "台服截圖：購買 0/1，19 小時後補貨（=每日 06:00 重置）。",
+   "ko_give": "운철 광석",
+   "ko_get": "가죽+",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "elaine-soft",
+   "npc": "elaine",
+   "give": "最高級原木+",
+   "give_qty": 100,
+   "get": "柔軟原木",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "character",
+   "tier": "must",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30 11:19 台灣時間）"
+   ],
+   "confidence": "high",
+   "note": "舊頁面誤寫成兩筆堅硬原木，其實一筆是柔軟原木。 台服截圖：購買 0/1，19 小時後補貨（=每日 06:00 重置）。",
+   "ko_give": "최상급 통나무+",
+   "ko_get": "부드러운 통나무",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "elaine-hard",
+   "npc": "elaine",
+   "give": "最高級原木+",
+   "give_qty": 100,
+   "get": "堅硬原木",
+   "get_qty": 3,
+   "times": 1,
+   "period": "daily",
+   "scope": "character",
+   "tier": "must",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "台服遊戲內截圖（2026-11-30 11:19 台灣時間）"
+   ],
+   "confidence": "high",
+   "note": "台服截圖：購買 0/1，19 小時後補貨（=每日 06:00 重置）。",
+   "ko_give": "최상급 통나무+",
+   "ko_get": "단단한 통나무",
+   "tw_status": "台服已確認"
+  },
+  {
+   "id": "aideren-silver",
+   "npc": "aideren",
+   "give": "鱸魚辣魚湯",
+   "give_qty": 1,
+   "get": "銀合金錠",
+   "get_qty": 10,
+   "times": 1,
+   "period": "weekly",
+   "scope": "character",
+   "tier": "must",
+   "server": "TW+KR",
+   "sources": [
+    "https://github.com/kevin940726/mabiroutine/blob/a87c8705e2c6d987bcf3b53444c1413acc70022d/src/data/shops.json",
+    "https://namu.wiki/w/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC/%ED%8A%B9%EB%B3%84%20%EC%83%81%EC%A0%90",
+    "https://mabinogimobile.nipponhashi.com/barter/"
+   ],
+   "confidence": "high",
+   "note": "每角色一次，分身越多越划算。",
+   "ko_give": "농어 매운탕",
+   "ko_get": "은합금괴",
+   "tw_status": "台服已確認"
+  }
+ ]
+}
